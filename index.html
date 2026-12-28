@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DEEP CUT for Windows</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DEEP CUT is a free music discovery app for Windows, for finding the records almost nobody plays.">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:title" content="DEEP CUT for Windows">
+<meta property="og:description" content="Find the records almost nobody plays. A free music discovery app for Windows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mcflurry110.github.io/deep-cut/">
+<meta property="og:image" content="https://mcflurry110.github.io/deep-cut/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mcflurry110.github.io/deep-cut/">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/redaction-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#discover">Skip to the content</a>
+<nav aria-label="Main">
+  <a class="mark" href="#top" aria-label="DEEP CUT, back to the top"><span aria-hidden="true">DEEP CUT</span><span aria-hidden="true">DEEP CUT</span></a>
+  <a href="#discover">Discover</a><a href="#map">Map</a><a href="#test">DEEP TEST</a><a href="#player">Player</a><a href="#plus">PLUS</a>
+  <a class="get" href="#download">Download</a>
+</nav>
+
+<header id="top">
+  <div class="pitch">
+    <h1>Find the records almost nobody plays</h1>
+    <p>DEEP CUT is a free music discovery app for Windows. Start with 375 underground albums from 51 countries, then keep going down.</p>
+    <a class="btn" href="https://github.com/mcflurry110/deep-cut/releases/download/v1.0.0/DEEP-CUT-Setup-1.0.0.exe">Download for Windows</a>
+    <small>Version 1.0.0, 109 MB. No account needed.</small>
+  </div>
+  <svg class="disc" viewBox="0 0 1000 1000" aria-hidden="true">
+    <defs>
+      <clipPath id="up"><path d="M-50-50H1050V488L-50 624Z"/></clipPath>
+      <clipPath id="dn"><path d="M-50 624L1050 488V1050H-50Z"/></clipPath>
+      <linearGradient id="sh" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <g id="d">
+        <circle cx="500" cy="500" r="490" fill="#1a1a1c"/>
+        <g class="g" fill="none" stroke="#3d3d42" stroke-width="1.6"><circle cx="500" cy="500" r="178.0"/><circle cx="500" cy="500" r="189.6"/><circle cx="500" cy="500" r="201.2"/><circle cx="500" cy="500" r="212.8"/><circle cx="500" cy="500" r="224.4"/><circle cx="500" cy="500" r="236.0"/><circle cx="500" cy="500" r="247.6"/><circle cx="500" cy="500" r="259.2"/><circle cx="500" cy="500" r="270.8"/><circle cx="500" cy="500" r="282.4"/><circle cx="500" cy="500" r="294.0"/><circle cx="500" cy="500" r="305.6"/><circle cx="500" cy="500" r="317.2"/><circle cx="500" cy="500" r="328.8"/><circle cx="500" cy="500" r="340.4"/><circle cx="500" cy="500" r="352.0"/><circle cx="500" cy="500" r="363.6"/><circle cx="500" cy="500" r="375.2"/><circle cx="500" cy="500" r="386.8"/><circle cx="500" cy="500" r="398.4"/><circle cx="500" cy="500" r="410.0"/><circle cx="500" cy="500" r="421.6"/><circle cx="500" cy="500" r="433.2"/><circle cx="500" cy="500" r="444.8"/><circle cx="500" cy="500" r="456.4"/><circle cx="500" cy="500" r="468.0"/><circle cx="500" cy="500" r="479.6"/></g>
+        <path d="M500 500L120 190A490 490 0 0 1 330 40Z" fill="url(#sh)"/><path d="M500 500L880 810A490 490 0 0 1 670 960Z" fill="#fff" fill-opacity=".05"/>
+        <circle cx="500" cy="500" r="158" fill="#8e1d25"/><circle cx="500" cy="500" r="146" fill="none" stroke="#c4464f" stroke-width="1.5"/><circle cx="500" cy="500" r="17" fill="#0c0c0d"/>
+      </g>
+    </defs>
+    <use href="#d" clip-path="url(#up)"/>
+    <g class="low" id="low"><use href="#d" clip-path="url(#dn)"/></g>
+  </svg>
+  <div class="dial">
+    <div class="now" aria-live="polite"><strong id="title">Biokinetics</strong><b class="no c50" id="depth" style="font-weight:400">75</b><span id="by">Porter Ricks, Berlin, 1996</span><i id="fans">815 followers on Deezer</i></div>
+    <input type="range" id="dive" min="0" max="26" step="1" value="16" aria-label="Depth: slide to go from well known to almost unknown">
+    <div class="ends"><span>Everybody knows it</span><span>Almost nobody does</span></div>
+  </div>
+</header>
+
+<main>
+<section id="discover" class="alt">
+  <div class="head">
+    <h2 class="c10">Say what you want to hear</h2>
+    <p>Fill in as much of the sentence as you like: genre, country, decade, mood, instruments, production. Every album has a depth from 1 to 99, worked out from how few people follow the artist, so you can also choose how obscure to go.</p>
+  </div>
+  <div class="wide"><picture><source media="(max-width: 820px)" srcset="img/discover-s.webp" width="1690" height="700"><img src="img/discover.webp" width="2320" height="690" alt="The Discover page in DEEP CUT. It reads: Play me post-punk and art punk, preferably any subgenre, from anywhere in 1980s. It should feel bleak."></picture></div>
+  <div class="lines">
+    <div><h3>Take me somewhere</h3><p>One button drops you onto a record you did not ask for. Press T and it happens from anywhere in the app.</p></div>
+    <div><h3>Down the rabbit hole</h3><p>Start from an artist and follow who sits near them, one step after another, until you have forgotten where you began.</p></div>
+    <div><h3>A new front page every day</h3><p>An album of the day, hidden gems and forgotten classics. They lean towards your taste as you rate and keep things.</p></div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="head">
+    <h2 class="c20">72 scenes, and where they happened</h2>
+    <p>Choose a country for its artists, genres and albums, or a point for the story of one scene. Move the slider to see what was going on in a given year.</p>
+  </div>
+  <div class="wide"><picture><source media="(max-width: 820px)" srcset="img/map-s.webp" width="1960" height="1000"><img src="img/map.webp" width="2558" height="1600" loading="lazy" alt="The Underground map in DEEP CUT: a world map shaded by how many albums come from each country, with points for scenes such as Lima garage, Swinging Addis and Anadolu rock."></picture></div>
+</section>
+
+<section id="test" class="alt">
+  <div class="head">
+    <h2 class="c35">Take the DEEP TEST</h2>
+    <p>A few odd questions, then a blind round where you hear music without being told what it is. You get a listening profile and six records to start with, and the front page changes to match.</p>
+  </div>
+  <div class="wide"><picture><source media="(max-width: 820px)" srcset="img/test-s.webp" width="1720" height="990"><img src="img/test.webp" width="2320" height="1040" loading="lazy" alt="A DEEP TEST question: It is two in the morning. Where would you rather be? Answers include a basement with one red bulb, alone on a night bus, and an empty swimming pool."></picture></div>
+</section>
+
+<section id="player">
+  <div class="head">
+    <h2 class="c50">Your own files play in full</h2>
+    <p>Add a folder of MP3, FLAC, M4A, AAC, OGG, Opus or WAV files and DEEP CUT reads the tags and artwork. Everything else plays as a 30-second preview from Deezer or Apple Music. When a track has no preview, the app says so.</p>
+  </div>
+  <div class="wide"><picture><source media="(max-width: 820px)" srcset="img/player-s.webp" width="1010" height="156"><img class="full" src="img/player.webp" width="2558" height="156" loading="lazy" alt="The DEEP CUT player bar, playing a local file with its waveform, volume, queue and mini-player buttons."></picture></div>
+  <div class="lines">
+    <div><h3>Keep what you find</h3><p>Favourites, ratings, playlists, crates and an explore-later list. Your discovery history is there when you need to retrace a step.</p></div>
+    <div><h3>It stays on your PC</h3><p>There is no account and no DEEP CUT server. The app goes online only to look up music, artwork and previews.</p></div>
+    <div><h3>Take it with you</h3><p>Export your collection as a spreadsheet, web page or backup file, and playlists of your own files as M3U.</p></div>
+  </div>
+</section>
+
+<section id="plus" class="alt">
+  <div class="head">
+    <h2 class="c70">Free, and PLUS</h2>
+    <p>Discovery is free and stays free. PLUS adds finer tools for people who dig a lot, and every copy can try it for 14 days.</p>
+  </div>
+  <div class="two">
+    <div><h3>Free</h3><ul><li>The whole archive, the map and the DEEP TEST</li><li>Search, Discover and the rabbit hole</li><li>Previews, and your own files in full</li><li>Favourites, ratings and playlists</li><li>Three crates</li><li>Three themes</li></ul></div>
+    <div><h3>PLUS</h3><ul><li>Dials for adventure, depth, decade and geography</li><li>Unlimited crates</li><li>Several choices per blank in Discover, and exclusions</li><li>Detailed statistics and a listening calendar</li><li>Discovery reports as a PDF</li><li>Three more themes, your own accent colour, sleeve sizes</li></ul></div>
+  </div>
+  <p class="dim">PLUS keys are not on sale yet. Start the trial in the app, under Settings.</p>
+</section>
+
+<section id="download">
+  <div class="two">
+    <div class="grab">
+      <h2>Download DEEP CUT</h2>
+      <a class="btn" href="https://github.com/mcflurry110/deep-cut/releases/download/v1.0.0/DEEP-CUT-Setup-1.0.0.exe">Download for Windows</a>
+      <p>Version 1.0.0, 109 MB. Tested on Windows 11. 64-bit Windows 10 should work too. There is no Mac or phone version.</p>
+    </div>
+    <ol>
+      <li>Open the file you downloaded. It installs for you only and needs no administrator password.</li>
+      <li>Windows may say it does not recognise the app, because this version is not code-signed. If you trust where you got it, choose More info, then Run anyway.</li>
+      <li>To check that the file arrived unchanged, compare its SHA-256: <code>edb75cc116de4ce4bf24c88a3025da0261e0028f189cbc6cfbec0c38952212cc</code></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="mark" href="#top" aria-label="DEEP CUT, back to the top"><span aria-hidden="true">DEEP CUT</span><span aria-hidden="true">DEEP CUT</span></a>
+  <p>Catalogue, previews and facts in the app come from Deezer, Apple Music, MusicBrainz, the Cover Art Archive and Wikipedia. DEEP CUT is not affiliated with them, or with any artist named here. Follower counts on this page were read from Deezer in December 2026.</p>
+  <p>Set in Redaction and Archivo, both under the SIL Open Font License. Map outlines by Natural Earth.</p>
+</footer>
+
+<script>
+{
+  // depth, title, artist, year, city, Deezer followers
+  const records = [
+  [20,"Third","Portishead",2008,"Bristol",589496],
+  [27,"Geogaddi","Boards of Canada",2002,"Edinburgh",278495],
+  [29,"Super Ape","Lee \"Scratch\" Perry",1976,"Kingston",207454],
+  [34,"Fetus","Franco Battiato",1972,"Milan",112648],
+  [36,"Souvlaki","Slowdive",1993,"Reading",85788],
+  [39,"Mulatu of Ethiopia","Mulatu Astatke",1972,"Addis Ababa",58820],
+  [43,"Medusa","Clan of Xymox",1986,"Nijmegen",37136],
+  [46,"The Mantle","Agalloch",2002,"Portland",24933],
+  [51,"Spiderland","Slint",1991,"Louisville",14608],
+  [53,"Tocsin","Xmal Deutschland",1984,"Hamburg",10793],
+  [57,"Grauzone","Grauzone",1981,"Bern",6606],
+  [60,"Feeding the Flame","Sad Lovers and Giants",1983,"Watford",4735],
+  [65,"Deceit","This Heat",1981,"London",2697],
+  [68,"New Mexico","Oppenheimer Analysis",1982,"London",1776],
+  [70,"Kakashi","Yasuaki Shimizu",1982,"Tokyo",1426],
+  [73,"Seven Songs","23 Skidoo",1982,"London",1011],
+  [75,"Biokinetics","Porter Ricks",1996,"Berlin",815],
+  [79,"Biotop","Asmus Tietchens",1981,"Hamburg",465],
+  [81,"The Plateau Phase","Crispy Ambulance",1982,"Manchester",374],
+  [84,"Plux Quba","Nuno Canavarro",1988,"Lisbon",240],
+  [86,"Phew","Phew",1981,"Osaka",195],
+  [90,"Static Disposal","Debris'",1976,"Chickasha",114],
+  [91,"Duma","Duma",2020,"Nairobi",105],
+  [93,"Morse","Alastair Galbraith",1993,"Dunedin",78],
+  [95,"Scheintot","Factrix",1981,"San Francisco",59],
+  [96,"Dead as Dreams","Weakling",2000,"San Francisco",53],
+  [99,"El poeta del ruido","Decibel",1979,"Mexico City",7]
+  ];
+  const cuts = [[34, ''], [46, 'c10'], [56, 'c20'], [66, 'c35'], [76, 'c50'], [86, 'c70'], [101, 'c100']];
+  const $ = (id) => document.getElementById(id), dive = $('dive'), grooves = document.querySelectorAll('#d .g circle');
+  const show = () => {
+    const [d, title, artist, year, city, fans] = records[dive.value], cut = cuts.find(([to]) => d < to)[1];
+    $('title').textContent = title; $('title').className = cut; $('depth').textContent = d; $('depth').className = 'no ' + cut;
+    $('by').textContent = `${artist}, ${city}, ${year}`; $('fans').textContent = `${fans.toLocaleString('en')} followers on Deezer`;
+    dive.style.setProperty('--p', dive.value / dive.max * 100 + '%'); dive.setAttribute('aria-valuetext', `Depth ${d}: ${title} by ${artist}`);
+    // The deeper it goes, the further the record slips apart and the more its grooves wear away.
+    $('low').style.transform = `translate(${d * 1.1}px, ${d * .42}px)`;
+    grooves.forEach((c, i) => c.setAttribute('stroke-dasharray', d < 46 ? 'none' : `${Math.max(5, (110 - d) * (3 + i * 7 % 5))} ${(d - 44) * (.4 + i * 3 % 4 * .35)}`));
+  };
+  dive.addEventListener('input', show); show();
+}
+</script>
+</body>
+</html>
