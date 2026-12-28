@@ -89,3 +89,9 @@ footer p { max-width: 86ch; }
   .wide { margin-inline: calc(var(--gut) * -1); } .wide img { width: 100%; margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+.policy { padding: 72px var(--gut) 110px; }
+.policy h1 { font-size: clamp(42px, 5vw, 68px); margin-bottom: 18px; }
+.policy h2 { font-size: clamp(27px, 2.6vw, 36px); margin: 52px 0 14px; }
+.policy p + p { margin-top: 16px; }
+.policy ul { max-width: 62ch; margin: 16px 0; padding-left: 0; }
+.policy li { margin: 8px 0; overflow-wrap: anywhere; }
